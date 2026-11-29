@@ -400,6 +400,9 @@ require_once __DIR__ . '/identity.php';
                     <p class="shoutbox-description" style="font-family: var(--font-body, sans-serif); font-size: 0.95rem; line-height: 1.65; color: #64748b; margin: 0;">
                         Papan pesan terpusat antarmahasiswa kelompok dengan sinkronisasi AJAX, perlindungan SQL Injection dan XSS, serta pelacakan node server.
                     </p>
+                    <div style="margin-top: 1.5rem;">
+                        <a href="app/index.php" class="btn btn--primary" style="border-radius: 8px;">Buka Aplikasi Shoutbox &nearr;</a>
+                    </div>
                 </div>
 
                 
