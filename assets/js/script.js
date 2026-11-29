@@ -467,8 +467,11 @@ function initShoutboxControls() {
 
     if (reloadShoutboxBtn && shoutboxFrame) {
         reloadShoutboxBtn.addEventListener('click', () => {
-            const currentSrc = shoutboxFrame.getAttribute('src') || appUrl;
-            shoutboxFrame.setAttribute('src', currentSrc);
+            try {
+                shoutboxFrame.contentWindow.location.reload();
+            } catch (_) {
+                shoutboxFrame.setAttribute('src', `${appUrl}?v=${Date.now()}`);
+            }
         });
     }
 }

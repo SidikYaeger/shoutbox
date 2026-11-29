@@ -197,12 +197,12 @@ $memberNim   = (string) MEMBER_NIM;
                     <div class="shoutbox-frame-wrap">
                         <iframe
                             id="shoutboxFrame"
-                            src="app/index.php"
+                            src="app/index.php?v=<?= time() ?>"
                             class="shoutbox-iframe notranslate"
                             translate="no"
                             scrolling="no"
                             title="Shoutbox Cloud Computing App — Dilayani oleh <?= e($memberNama) ?> (<?= e($memberNim) ?>)"
-                            loading="lazy">
+                            loading="eager">
                         </iframe>
                     </div>
                 </div>
