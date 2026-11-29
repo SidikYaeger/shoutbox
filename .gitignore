@@ -1,0 +1,10 @@
+# Kredensial lokal (jangan di-commit)
+config/db.php
+
+# Sub-repo aplikasi kelompok terpisah
+app/
+
+# Dokumen & file sistem lokal
+*.pdf
+.DS_Store
+Thumbs.db
