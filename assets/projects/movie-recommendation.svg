@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="100%" height="100%">
+  <defs>
+    <linearGradient id="fuzzyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="curve1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="curve2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="curve3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="480" fill="url(#fuzzyBg)"/>
+
+  <!-- Window Container -->
+  <g transform="translate(40, 36)">
+    <!-- Window Frame -->
+    <rect width="720" height="408" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+
+    <!-- Window Topbar -->
+    <rect width="720" height="42" rx="14" fill="#1e293b"/>
+    <rect y="28" width="720" height="14" fill="#1e293b"/>
+    <circle cx="24" cy="21" r="5.5" fill="#ef4444"/>
+    <circle cx="42" cy="21" r="5.5" fill="#f59e0b"/>
+    <circle cx="60" cy="21" r="5.5" fill="#10b981"/>
+
+    <!-- URL / App info -->
+    <rect x="230" y="9" width="260" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="360" y="25" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11" text-anchor="middle" font-weight="500">localhost:8501 • Streamlit App</text>
+
+    <!-- Sidebar (Streamlit Sidebar Style) -->
+    <g transform="translate(0, 42)">
+      <rect width="180" height="366" fill="#111827" stroke="#1e293b" stroke-width="1"/>
+      <text x="16" y="28" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">Fuzzy Parameters</text>
+
+      <!-- Slider 1 -->
+      <g transform="translate(16, 46)">
+        <text x="0" y="10" fill="#cbd5e1" font-family="sans-serif" font-size="10">Critic Rating (0-10)</text>
+        <line x1="0" y1="22" x2="148" y2="22" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+        <line x1="0" y1="22" x2="110" y2="22" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="110" cy="22" r="6" fill="#38bdf8"/>
+        <text x="126" y="12" fill="#38bdf8" font-family="sans-serif" font-size="10" font-weight="bold">8.2</text>
+      </g>
+
+      <!-- Slider 2 -->
+      <g transform="translate(16, 96)">
+        <text x="0" y="10" fill="#cbd5e1" font-family="sans-serif" font-size="10">Box Office Success</text>
+        <line x1="0" y1="22" x2="148" y2="22" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+        <line x1="0" y1="22" x2="90" y2="22" stroke="#a855f7" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="90" cy="22" r="6" fill="#a855f7"/>
+        <text x="126" y="12" fill="#a855f7" font-family="sans-serif" font-size="10" font-weight="bold">75%</text>
+      </g>
+
+      <!-- Model Radio -->
+      <g transform="translate(16, 148)">
+        <text x="0" y="10" fill="#cbd5e1" font-family="sans-serif" font-size="10">Inference Engine</text>
+        
+        <circle cx="6" cy="26" r="4" fill="#38bdf8"/>
+        <text x="16" y="30" fill="#f1f5f9" font-family="sans-serif" font-size="10">Mamdani (Centroid)</text>
+        
+        <circle cx="6" cy="48" r="4" fill="#334155"/>
+        <text x="16" y="52" fill="#94a3b8" font-family="sans-serif" font-size="10">Sugeno (Weighted Avg)</text>
+      </g>
+
+      <!-- Badge Pandas -->
+      <g transform="translate(16, 280)">
+        <rect width="148" height="54" rx="8" fill="#1e293b" stroke="#334155"/>
+        <text x="12" y="22" fill="#94a3b8" font-family="sans-serif" font-size="9.5">DATA ENGINE</text>
+        <text x="12" y="42" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="bold">Pandas + SciKit-Fuzzy</text>
+      </g>
+    </g>
+
+    <!-- Main Content Area -->
+    <g transform="translate(200, 54)">
+      <!-- Heading -->
+      <text x="0" y="18" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="17" font-weight="700">Fuzzy Membership Functions (Sugeno/Mamdani)</text>
+      <text x="0" y="34" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11">Visualizing input linguistic variables &amp; defuzzified score</text>
+
+      <!-- Fuzzy Graph Visualization -->
+      <g transform="translate(0, 48)">
+        <rect width="500" height="150" rx="10" fill="#1e293b" stroke="#334155"/>
+        
+        <!-- Graph Grid -->
+        <line x1="30" y1="120" x2="480" y2="120" stroke="#475569" stroke-width="1"/>
+        <line x1="30" y1="20" x2="30" y2="120" stroke="#475569" stroke-width="1"/>
+        
+        <!-- Curve 1: Low (Cyan) -->
+        <polygon points="30,120 30,35 150,120" fill="url(#curve1)"/>
+        <polyline points="30,35 150,120" stroke="#38bdf8" stroke-width="2.5" fill="none"/>
+        <text x="50" y="50" fill="#38bdf8" font-family="sans-serif" font-size="10" font-weight="600">Poor (μ)</text>
+
+        <!-- Curve 2: Medium (Yellow) -->
+        <polygon points="100,120 230,35 360,120" fill="url(#curve2)"/>
+        <polyline points="100,120 230,35 360,120" stroke="#fbbf24" stroke-width="2.5" fill="none"/>
+        <text x="210" y="30" fill="#fbbf24" font-family="sans-serif" font-size="10" font-weight="600">Average</text>
+
+        <!-- Curve 3: High (Pink) -->
+        <polygon points="300,120 420,35 480,35 480,120" fill="url(#curve3)"/>
+        <polyline points="300,120 420,35 480,35" stroke="#ec4899" stroke-width="2.5" fill="none"/>
+        <text x="410" y="50" fill="#ec4899" font-family="sans-serif" font-size="10" font-weight="600">Masterpiece</text>
+
+        <!-- Defuzzified Output Marker -->
+        <line x1="380" y1="18" x2="380" y2="120" stroke="#10b981" stroke-width="2" stroke-dasharray="4 4"/>
+        <circle cx="380" cy="55" r="4.5" fill="#10b981"/>
+        <text x="365" y="14" fill="#10b981" font-family="sans-serif" font-size="10" font-weight="bold">Score: 8.7</text>
+      </g>
+
+      <!-- Output / Recommendation Results -->
+      <g transform="translate(0, 214)">
+        <text x="0" y="16" fill="#cbd5e1" font-family="sans-serif" font-size="12" font-weight="700">Top Recommended Matches</text>
+
+        <!-- Movie Card 1 -->
+        <g transform="translate(0, 26)">
+          <rect width="240" height="96" rx="8" fill="#1e293b" stroke="#334155"/>
+          <rect x="12" y="12" width="48" height="72" rx="4" fill="#312e81"/>
+          <text x="36" y="52" fill="#818cf8" font-family="sans-serif" font-size="20" text-anchor="middle">🎬</text>
+          
+          <text x="70" y="30" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">Interstellar (2014)</text>
+          <text x="70" y="48" fill="#94a3b8" font-family="sans-serif" font-size="10">Sci-Fi • Christopher Nolan</text>
+          
+          <rect x="70" y="60" width="84" height="20" rx="4" fill="#10b981" fill-opacity="0.15"/>
+          <text x="78" y="74" fill="#34d399" font-family="sans-serif" font-size="10" font-weight="bold">★ 94% Match</text>
+        </g>
+
+        <!-- Movie Card 2 -->
+        <g transform="translate(254, 26)">
+          <rect width="246" height="96" rx="8" fill="#1e293b" stroke="#334155"/>
+          <rect x="12" y="12" width="48" height="72" rx="4" fill="#4c1d95"/>
+          <text x="36" y="52" fill="#c084fc" font-family="sans-serif" font-size="20" text-anchor="middle">🌌</text>
+          
+          <text x="70" y="30" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="700">Inception (2010)</text>
+          <text x="70" y="48" fill="#94a3b8" font-family="sans-serif" font-size="10">Action / Sci-Fi • Mind-Bending</text>
+
+          <rect x="70" y="60" width="84" height="20" rx="4" fill="#10b981" fill-opacity="0.15"/>
+          <text x="78" y="74" fill="#34d399" font-family="sans-serif" font-size="10" font-weight="bold">★ 91% Match</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
