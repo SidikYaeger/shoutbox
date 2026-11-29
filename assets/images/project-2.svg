@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100%" height="100%">
+  <defs>
+    <linearGradient id="aiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="fuzzyGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="fuzzyGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="fuzzyGrad3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="28" fill="url(#aiGrad)"/>
+
+  <g transform="translate(60, 50)">
+    <!-- Window Frame -->
+    <rect width="1080" height="700" rx="20" fill="#111217" stroke="#27272a" stroke-width="2"/>
+    <circle cx="36" cy="30" r="7" fill="#ef4444"/>
+    <circle cx="58" cy="30" r="7" fill="#f59e0b"/>
+    <circle cx="80" cy="30" r="7" fill="#10b981"/>
+    <text x="120" y="35" fill="#a1a1aa" font-family="'Inter', sans-serif" font-size="14" font-weight="600">Fuzzy Logic Prediction Engine • Anime Rating &amp; Recommendation Inference System</text>
+
+    <!-- Left Box: Membership Function Plots -->
+    <g transform="translate(40, 70)">
+      <rect width="660" height="380" rx="14" fill="#18181b" stroke="#27272a" stroke-width="1.5"/>
+      <text x="25" y="35" fill="#f4f4f5" font-family="'Inter', sans-serif" font-size="14" font-weight="700">Fuzzy Membership Functions (μ)</text>
+      <text x="25" y="55" fill="#71717a" font-family="'Inter', sans-serif" font-size="11">Input Linguistic Variables: Story Pacing, Animation Quality, Character Depth</text>
+
+      <!-- Graph 1: Triangular / Trapezoidal Functions -->
+      <g transform="translate(30, 80)">
+        <!-- Grid lines -->
+        <line x1="40" y1="20" x2="40" y2="220" stroke="#3f3f46" stroke-width="1.5"/>
+        <line x1="40" y1="220" x2="580" y2="220" stroke="#3f3f46" stroke-width="1.5"/>
+        <line x1="40" y1="60" x2="580" y2="60" stroke="#27272a" stroke-dasharray="4 4"/>
+        <text x="15" y="65" fill="#a1a1aa" font-family="'JetBrains Mono', monospace" font-size="10">1.0</text>
+        <text x="15" y="145" fill="#a1a1aa" font-family="'JetBrains Mono', monospace" font-size="10">0.5</text>
+        <text x="15" y="225" fill="#a1a1aa" font-family="'JetBrains Mono', monospace" font-size="10">0.0</text>
+
+        <!-- Low Curve (Trapezoid / Triangle) -->
+        <polygon points="40,60 120,60 220,220 40,220" fill="url(#fuzzyGrad1)" stroke="#8b5cf6" stroke-width="2.5"/>
+        <text x="100" y="50" fill="#a78bfa" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700">LOW (Flop)</text>
+
+        <!-- Medium Curve -->
+        <polygon points="160,220 290,60 420,220" fill="url(#fuzzyGrad2)" stroke="#3b82f6" stroke-width="2.5"/>
+        <text x="260" y="50" fill="#60a5fa" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700">AVERAGE (Decent)</text>
+
+        <!-- High Curve -->
+        <polygon points="360,220 460,60 580,60 580,220" fill="url(#fuzzyGrad3)" stroke="#10b981" stroke-width="2.5"/>
+        <text x="470" y="50" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700">HIGH (Masterpiece)</text>
+
+        <!-- Active Inference Pointer -->
+        <line x1="390" y1="30" x2="390" y2="220" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6 4"/>
+        <circle cx="390" cy="100" r="5" fill="#f59e0b"/>
+        <text x="395" y="40" fill="#fbbf24" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">Input X = 8.4 (μ=0.72)</text>
+      </g>
+    </g>
+
+    <!-- Right Box: Prediction Summary / Defuzzification Result -->
+    <g transform="translate(730, 70)">
+      <rect width="310" height="600" rx="14" fill="#18181b" stroke="#27272a" stroke-width="1.5"/>
+      <text x="20" y="35" fill="#f4f4f5" font-family="'Inter', sans-serif" font-size="14" font-weight="700">Inference &amp; Output</text>
+      <text x="20" y="55" fill="#71717a" font-family="'Inter', sans-serif" font-size="11">Mamdani / Centroid Defuzzification</text>
+
+      <!-- Target Anime Card -->
+      <rect x="15" y="75" width="280" height="150" rx="10" fill="#27272a" stroke="#3f3f46" stroke-width="1"/>
+      <text x="25" y="102" fill="#38bdf8" font-family="'Inter', sans-serif" font-size="11" font-weight="600">ANIME EVALUATION TARGET</text>
+      <text x="25" y="130" fill="#ffffff" font-family="'Inter', sans-serif" font-size="16" font-weight="800">Sousou no Frieren</text>
+      <text x="25" y="152" fill="#a1a1aa" font-family="'Inter', sans-serif" font-size="11">Genre: Fantasy, Adventure, Drama</text>
+      
+      <g transform="translate(25, 170)">
+        <rect x="0" y="0" width="80" height="24" rx="4" fill="#10b981" fill-opacity="0.2"/>
+        <text x="8" y="16" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="10">Story: 9.2</text>
+
+        <rect x="90" y="0" width="80" height="24" rx="4" fill="#3b82f6" fill-opacity="0.2"/>
+        <text x="98" y="16" fill="#60a5fa" font-family="'JetBrains Mono', monospace" font-size="10">Anim: 9.5</text>
+
+        <rect x="180" y="0" width="75" height="24" rx="4" fill="#8b5cf6" fill-opacity="0.2"/>
+        <text x="188" y="16" fill="#a78bfa" font-family="'JetBrains Mono', monospace" font-size="10">OST: 9.0</text>
+      </g>
+
+      <!-- Predicted Score Circle Card -->
+      <rect x="15" y="245" width="280" height="165" rx="10" fill="#27272a" stroke="#10b981" stroke-width="1.5"/>
+      <text x="25" y="275" fill="#a1a1aa" font-family="'Inter', sans-serif" font-size="11" font-weight="600">PREDICTED RATING (DEFUZZIFIED)</text>
+      <text x="25" y="325" fill="#10b981" font-family="'JetBrains Mono', monospace" font-size="38" font-weight="800">9.38 <tspan font-size="16" fill="#71717a">/ 10</tspan></text>
+      <text x="25" y="355" fill="#34d399" font-family="'Inter', sans-serif" font-size="12" font-weight="600">★ Highly Recommended Masterpiece</text>
+      <text x="25" y="385" fill="#9ca3af" font-family="'Inter', sans-serif" font-size="10">Confidence Level: 96.4% via Center of Gravity</text>
+
+      <!-- Rules Matrix Summary -->
+      <rect x="15" y="430" width="280" height="150" rx="10" fill="#27272a"/>
+      <text x="25" y="455" fill="#e4e4e7" font-family="'Inter', sans-serif" font-size="12" font-weight="700">Fired IF-THEN Rules</text>
+      <text x="25" y="480" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10">R12: IF Story IS High AND Anim IS High THEN Output IS Masterpiece (w=0.88)</text>
+      <text x="25" y="515" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="10">R07: IF OST IS High THEN Rec IS Strong (w=0.74)</text>
+      <text x="25" y="550" fill="#60a5fa" font-family="'JetBrains Mono', monospace" font-size="10">> Output crisp value calculated in 4.2ms</text>
+    </g>
+
+    <!-- Bottom Fuzzy Pipeline Flow -->
+    <g transform="translate(40, 475)">
+      <rect width="660" height="195" rx="14" fill="#18181b" stroke="#27272a" stroke-width="1.5"/>
+      <text x="25" y="30" fill="#f4f4f5" font-family="'Inter', sans-serif" font-size="13" font-weight="700">Fuzzy Logic Inference Pipeline</text>
+
+      <!-- Pipeline Steps -->
+      <g transform="translate(25, 55)">
+        <rect x="0" y="0" width="130" height="90" rx="8" fill="#27272a" stroke="#3f3f46" stroke-width="1"/>
+        <text x="15" y="25" fill="#a78bfa" font-family="'Inter', sans-serif" font-size="11" font-weight="700">1. Fuzzification</text>
+        <text x="15" y="50" fill="#71717a" font-family="'Inter', sans-serif" font-size="10">Crisp scores mapped to degrees of truth [0, 1]</text>
+
+        <text x="145" y="50" fill="#71717a" font-size="18">→</text>
+
+        <rect x="170" y="0" width="130" height="90" rx="8" fill="#27272a" stroke="#3f3f46" stroke-width="1"/>
+        <text x="15" y="25" fill="#60a5fa" font-family="'Inter', sans-serif" font-size="11" font-weight="700" transform="translate(170, 0)">2. Rule Base</text>
+        <text x="15" y="50" fill="#71717a" font-family="'Inter', sans-serif" font-size="10" transform="translate(170, 0)">27 fuzzy IF-THEN linguistic rules evaluated</text>
+
+        <text x="315" y="50" fill="#71717a" font-size="18">→</text>
+
+        <rect x="340" y="0" width="130" height="90" rx="8" fill="#27272a" stroke="#3f3f46" stroke-width="1"/>
+        <text x="15" y="25" fill="#fbbf24" font-family="'Inter', sans-serif" font-size="11" font-weight="700" transform="translate(340, 0)">3. Aggregation</text>
+        <text x="15" y="50" fill="#71717a" font-family="'Inter', sans-serif" font-size="10" transform="translate(340, 0)">Max-Min composition of rule strengths</text>
+
+        <text x="485" y="50" fill="#71717a" font-size="18">→</text>
+
+        <rect x="510" y="0" width="120" height="90" rx="8" fill="#27272a" stroke="#10b981" stroke-width="1"/>
+        <text x="15" y="25" fill="#34d399" font-family="'Inter', sans-serif" font-size="11" font-weight="700" transform="translate(510, 0)">4. Defuzzify</text>
+        <text x="15" y="50" fill="#71717a" font-family="'Inter', sans-serif" font-size="10" transform="translate(510, 0)">Centroid method yields final score</text>
+      </g>
+    </g>
+  </g>
+</svg>

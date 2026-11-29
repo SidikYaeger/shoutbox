@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="c1Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="700" rx="28" fill="url(#c1Grad)"/>
+  
+  <circle cx="200" cy="150" r="300" fill="#3b82f6" fill-opacity="0.15" filter="blur(60px)"/>
+  <circle cx="1200" cy="550" r="250" fill="#8b5cf6" fill-opacity="0.12" filter="blur(60px)"/>
+
+  <!-- Code Editor Window -->
+  <g transform="translate(140, 100)">
+    <rect width="1120" height="500" rx="20" fill="#0b0f19" stroke="#334155" stroke-width="2"/>
+    <circle cx="36" cy="30" r="7" fill="#ef4444"/>
+    <circle cx="58" cy="30" r="7" fill="#f59e0b"/>
+    <circle cx="80" cy="30" r="7" fill="#10b981"/>
+    <text x="120" y="36" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="14">index.php — ManPro / Personal Page</text>
+
+    <!-- Code Lines -->
+    <g transform="translate(40, 70)" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="17" line-height="28">
+      <text y="30" fill="#f43f5e">&lt;?php</text>
+      <text y="70" fill="#64748b">// Personal Page Architecture • Telkom University</text>
+      <text y="110" fill="#38bdf8">require_once <tspan fill="#facc15">'identity.php'</tspan>;</text>
+      <text y="150" fill="#38bdf8">require_once <tspan fill="#facc15">'app/partials/served_by.php'</tspan>;</text>
+      <text y="210" fill="#94a3b8"><tspan fill="#c084fc">class</tspan> <tspan fill="#67e8f9">DeveloperProfile</tspan> {</text>
+      <text y="250" fill="#94a3b8">    <tspan fill="#c084fc">public string</tspan> $name = <tspan fill="#a7f3d0">"Muhammad Adirajasa Gumilar"</tspan>;</text>
+      <text y="290" fill="#94a3b8">    <tspan fill="#c084fc">public string</tspan> $nim  = <tspan fill="#a7f3d0">"103012400224"</tspan>;</text>
+      <text y="330" fill="#94a3b8">    <tspan fill="#c084fc">public string</tspan> $role = <tspan fill="#a7f3d0">"Fullstack Web &amp; Cloud Enthusiast"</tspan>;</text>
+      <text y="370" fill="#94a3b8">}</text>
+    </g>
+  </g>
+</svg>

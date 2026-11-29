@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="c2Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#27272a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="700" rx="28" fill="url(#c2Grad)"/>
+  
+  <!-- Cloud & DevOps Network Topology -->
+  <g transform="translate(100, 100)">
+    <rect width="1200" height="500" rx="20" fill="#121214" stroke="#3f3f46" stroke-width="2"/>
+    <text x="50" y="55" fill="#fafafa" font-family="'Inter', sans-serif" font-size="20" font-weight="700">Multi-Node Server Migration &amp; GCP Architecture</text>
+    <text x="50" y="85" fill="#a1a1aa" font-family="'Inter', sans-serif" font-size="14">Demonstrating server failover, route m4 identification, and isolated database clusters</text>
+
+    <!-- Nodes diagram -->
+    <!-- Node 1: Client Browser -->
+    <g transform="translate(60, 180)">
+      <rect width="200" height="180" rx="14" fill="#18181b" stroke="#60a5fa" stroke-width="2"/>
+      <circle cx="100" cy="50" r="26" fill="#2563eb" fill-opacity="0.2"/>
+      <text x="100" y="57" fill="#60a5fa" font-family="'Inter', sans-serif" font-size="20" text-anchor="middle" font-weight="bold">WWW</text>
+      <text x="100" y="110" fill="#f4f4f5" font-family="'Inter', sans-serif" font-size="15" text-anchor="middle" font-weight="600">Client / Browser</text>
+      <text x="100" y="140" fill="#71717a" font-family="'Inter', sans-serif" font-size="12" text-anchor="middle">HTTPS Requests</text>
+    </g>
+
+    <!-- Arrow 1 -->
+    <line x1="280" y1="270" x2="380" y2="270" stroke="#60a5fa" stroke-width="3" stroke-dasharray="6 6"/>
+
+    <!-- Node 2: Nginx / Load Balancer -->
+    <g transform="translate(400, 180)">
+      <rect width="220" height="180" rx="14" fill="#18181b" stroke="#10b981" stroke-width="2"/>
+      <circle cx="110" cy="50" r="26" fill="#10b981" fill-opacity="0.2"/>
+      <text x="110" y="57" fill="#34d399" font-family="'Inter', sans-serif" font-size="18" text-anchor="middle" font-weight="bold">NGINX</text>
+      <text x="110" y="110" fill="#f4f4f5" font-family="'Inter', sans-serif" font-size="15" text-anchor="middle" font-weight="600">Reverse Proxy</text>
+      <text x="110" y="140" fill="#71717a" font-family="'Inter', sans-serif" font-size="12" text-anchor="middle">m0 Ketua Node</text>
+    </g>
+
+    <!-- Arrow 2 -->
+    <line x1="640" y1="270" x2="740" y2="270" stroke="#10b981" stroke-width="3" stroke-dasharray="6 6"/>
+
+    <!-- Node 3: Member Node m4 -->
+    <g transform="translate(760, 160)">
+      <rect width="360" height="220" rx="16" fill="#1e1b4b" stroke="#818cf8" stroke-width="2"/>
+      <rect x="20" y="20" width="90" height="26" rx="13" fill="#4f46e5"/>
+      <text x="65" y="38" fill="#fff" font-family="'Inter', sans-serif" font-size="12" text-anchor="middle" font-weight="bold">M4 ACTIVE</text>
+      <text x="30" y="80" fill="#e0e7ff" font-family="'Inter', sans-serif" font-size="16" font-weight="700">Adirajasa's Server Node</text>
+      <text x="30" y="105" fill="#a5b4fc" font-family="'Inter', sans-serif" font-size="13">NIM: 103012400224 • htdocs/</text>
+      <line x1="30" y1="125" x2="330" y2="125" stroke="#3730a3" stroke-width="1"/>
+      <text x="30" y="150" fill="#c7d2fe" font-family="'Inter', sans-serif" font-size="12">✓ served_by.php Verified</text>
+      <text x="30" y="175" fill="#c7d2fe" font-family="'Inter', sans-serif" font-size="12">✓ config/.htaccess Deny Active</text>
+      <text x="30" y="200" fill="#c7d2fe" font-family="'Inter', sans-serif" font-size="12">✓ PDO MySQL Connected</text>
+    </g>
+  </g>
+</svg>
